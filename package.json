@@ -1,0 +1,21 @@
+{
+  "name": "ieeecs-event-platform",
+  "version": "1.0.0",
+  "description": "Full-Stack IEEE Computer Society Event Management & Registration Platform",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed"
+  },
+  "keywords": [
+    "ieee",
+    "computer-society",
+    "event-management",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "IEEE Computer Society",
+  "license": "MIT"
+}
+
